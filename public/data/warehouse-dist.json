@@ -1,0 +1,96 @@
+{
+  "totalQty": 120861,
+  "targetItemCount": 82,
+  "warehouses": [
+    {
+      "location": "A동 제품/상품",
+      "qty": 34801,
+      "amount": 60379556,
+      "ratio": 0.2879
+    },
+    {
+      "location": "[거점] 김포이지메디컴",
+      "qty": 13946,
+      "amount": 23427450,
+      "ratio": 0.1154
+    },
+    {
+      "location": "[거점] 향남이지메디컴",
+      "qty": 13026,
+      "amount": 19848270,
+      "ratio": 0.1078
+    },
+    {
+      "location": "[거점] 평택복산나이스",
+      "qty": 12637,
+      "amount": 14350858,
+      "ratio": 0.1046
+    },
+    {
+      "location": "[거점] 대전백제약품",
+      "qty": 9656,
+      "amount": 11276364,
+      "ratio": 0.0799
+    },
+    {
+      "location": "[거점] 대구아이팜코리아",
+      "qty": 8808,
+      "amount": 10288827,
+      "ratio": 0.0729
+    },
+    {
+      "location": "[거점] 파주백제약품",
+      "qty": 5600,
+      "amount": 7656120,
+      "ratio": 0.0463
+    },
+    {
+      "location": "[거점] 광주유진약품",
+      "qty": 4875,
+      "amount": 7350225,
+      "ratio": 0.0403
+    },
+    {
+      "location": "[거점] 영남백제약품",
+      "qty": 4466,
+      "amount": 6665720,
+      "ratio": 0.037
+    },
+    {
+      "location": "[거점] 부산복산나이스",
+      "qty": 4240,
+      "amount": 5057490,
+      "ratio": 0.0351
+    },
+    {
+      "location": "환입(불량)",
+      "qty": 3830,
+      "amount": 4969496,
+      "ratio": 0.0317
+    },
+    {
+      "location": "[거점] 평택백제약품",
+      "qty": 1695,
+      "amount": 2675685,
+      "ratio": 0.014
+    },
+    {
+      "location": "[거점] 원주백제약품",
+      "qty": 1637,
+      "amount": 2218008,
+      "ratio": 0.0135
+    },
+    {
+      "location": "환입(대기)",
+      "qty": 1537,
+      "amount": 1871754,
+      "ratio": 0.0127
+    },
+    {
+      "location": "환입(정상)",
+      "qty": 107,
+      "amount": 173355,
+      "ratio": 0.0009
+    }
+  ]
+}

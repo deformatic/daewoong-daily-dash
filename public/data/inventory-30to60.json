@@ -1,0 +1,932 @@
+{
+  "count": 103,
+  "items": [
+    {
+      "code": "9308243",
+      "name": "임팩타뮨정 2T (CVS) - 의약외품",
+      "inventoryDays": 30,
+      "availableQty": 16418,
+      "avg3m": 16960,
+      "lastMonth": 21648,
+      "thisMonth": 0
+    },
+    {
+      "code": "9300770",
+      "name": "크레젯정10/10밀리그램(에제티미브,로수바스타틴) 30T(용기)",
+      "inventoryDays": 30,
+      "availableQty": 22530,
+      "avg3m": 23217,
+      "lastMonth": 23591,
+      "thisMonth": 10946
+    },
+    {
+      "code": "9000267",
+      "name": "가스모틴산제(모사프리드시트르산염수화물) 30포(0.5g*30P)",
+      "inventoryDays": 30,
+      "availableQty": 9944,
+      "avg3m": 10127,
+      "lastMonth": 8764,
+      "thisMonth": 6927
+    },
+    {
+      "code": "9000105",
+      "name": "가스모틴정 5밀리그램 30TT(소포장)",
+      "inventoryDays": 31,
+      "availableQty": 47374,
+      "avg3m": 47840,
+      "lastMonth": 50323,
+      "thisMonth": 23553
+    },
+    {
+      "code": "7302304",
+      "name": "임팩타임 에너지젤 12포 (CVS)",
+      "inventoryDays": 31,
+      "availableQty": 8349,
+      "avg3m": 8433,
+      "lastMonth": 9511,
+      "thisMonth": 714
+    },
+    {
+      "code": "7301186",
+      "name": "에너씨슬 퍼펙트샷 이뮨+ 4개입",
+      "inventoryDays": 31,
+      "availableQty": 6098,
+      "avg3m": 6189,
+      "lastMonth": 6730,
+      "thisMonth": 1671
+    },
+    {
+      "code": "7300153",
+      "name": "콩코르정 2.5mg (Bisoprolol) 30T",
+      "inventoryDays": 32,
+      "availableQty": 288400,
+      "avg3m": 283420,
+      "lastMonth": 292553,
+      "thisMonth": 150398
+    },
+    {
+      "code": "9304418",
+      "name": "우루샷정 30T (쿠팡)",
+      "inventoryDays": 32,
+      "availableQty": 8693,
+      "avg3m": 8473,
+      "lastMonth": 12420,
+      "thisMonth": 2160
+    },
+    {
+      "code": "7300654",
+      "name": "넥시어드정/Esomeprazole 20mg/28T",
+      "inventoryDays": 32,
+      "availableQty": 13573,
+      "avg3m": 13087,
+      "lastMonth": 13020,
+      "thisMonth": 5409
+    },
+    {
+      "code": "7002500",
+      "name": "디페리손서방정 75mg 30T",
+      "inventoryDays": 33,
+      "availableQty": 4487,
+      "avg3m": 4162,
+      "lastMonth": 3825,
+      "thisMonth": 2140
+    },
+    {
+      "code": "9000183",
+      "name": "헤모큐플러스캡슐 120C (60CP*2EA)",
+      "inventoryDays": 33,
+      "availableQty": 493,
+      "avg3m": 457,
+      "lastMonth": 438,
+      "thisMonth": 369
+    },
+    {
+      "code": "7301205",
+      "name": "모비케어 일회용 프리미엄 3일(30회)",
+      "inventoryDays": 33,
+      "availableQty": 54,
+      "avg3m": 50,
+      "lastMonth": 40,
+      "thisMonth": 34
+    },
+    {
+      "code": "7302210",
+      "name": "이지덤뷰티 퀵카밍 6매 (파우치, 약국)_알콜스왑 동봉",
+      "inventoryDays": 34,
+      "availableQty": 14474,
+      "avg3m": 13032,
+      "lastMonth": 13402,
+      "thisMonth": 6830
+    },
+    {
+      "code": "9301017",
+      "name": "이지엔6이브 연질캡슐 10cp(2020년형)",
+      "inventoryDays": 35,
+      "availableQty": 239106,
+      "avg3m": 213863,
+      "lastMonth": 224395,
+      "thisMonth": 99781
+    },
+    {
+      "code": "7302244",
+      "name": "다이소 닥터베어 비타민D 4000IU (30정)_코스맥스바이오",
+      "inventoryDays": 35,
+      "availableQty": 25608,
+      "avg3m": 22424,
+      "lastMonth": 22908,
+      "thisMonth": 18432
+    },
+    {
+      "code": "7301193",
+      "name": "모비케어 일반 분석서비스권(100회)",
+      "inventoryDays": 35,
+      "availableQty": 61,
+      "avg3m": 54,
+      "lastMonth": 71,
+      "thisMonth": 22
+    },
+    {
+      "code": "7302245",
+      "name": "다이소 닥터베어 비타민B (30정)_코스맥스바이오",
+      "inventoryDays": 35,
+      "availableQty": 24801,
+      "avg3m": 22116,
+      "lastMonth": 29244,
+      "thisMonth": 13680
+    },
+    {
+      "code": "7301080",
+      "name": "이지덤뷰티 릴리프 99매 (파우치, H&B)",
+      "inventoryDays": 35,
+      "availableQty": 29,
+      "avg3m": 25,
+      "lastMonth": 61,
+      "thisMonth": 8
+    },
+    {
+      "code": "9300320",
+      "name": "뮤코트라정 100mg 500TT",
+      "inventoryDays": 36,
+      "availableQty": 3298,
+      "avg3m": 2803,
+      "lastMonth": 2667,
+      "thisMonth": 1568
+    },
+    {
+      "code": "7000806",
+      "name": "릭시아나정 15mg (Edoxaban Toxylate) 14T PPT",
+      "inventoryDays": 36,
+      "availableQty": 55096,
+      "avg3m": 47971,
+      "lastMonth": 50785,
+      "thisMonth": 22193
+    },
+    {
+      "code": "9301214",
+      "name": "뮤코트라서방정 150밀리그램 (레바미피드) 300TB",
+      "inventoryDays": 36,
+      "availableQty": 5214,
+      "avg3m": 4459,
+      "lastMonth": 4934,
+      "thisMonth": 2414
+    },
+    {
+      "code": "7300800",
+      "name": "덴티가드클리닉 안티프라그 레귤러 칫솔 4개입",
+      "inventoryDays": 36,
+      "availableQty": 1692,
+      "avg3m": 1439,
+      "lastMonth": 99,
+      "thisMonth": 5
+    },
+    {
+      "code": "7301195",
+      "name": "모비케어 프리미엄 분석서비스권(50회)",
+      "inventoryDays": 36,
+      "availableQty": 58,
+      "avg3m": 50,
+      "lastMonth": 62,
+      "thisMonth": 27
+    },
+    {
+      "code": "9000142",
+      "name": "우루사정300밀리그램(우르소데옥시콜산) 30TT 용기",
+      "inventoryDays": 37,
+      "availableQty": 29889,
+      "avg3m": 25153,
+      "lastMonth": 27653,
+      "thisMonth": 17598
+    },
+    {
+      "code": "7301206",
+      "name": "모비케어 일회용 프리미엄 7일(30회)",
+      "inventoryDays": 37,
+      "availableQty": 13,
+      "avg3m": 11,
+      "lastMonth": 12,
+      "thisMonth": 6
+    },
+    {
+      "code": "7301194",
+      "name": "모비케어 일반 분석서비스권(50회)",
+      "inventoryDays": 37,
+      "availableQty": 27,
+      "avg3m": 22,
+      "lastMonth": 22,
+      "thisMonth": 22
+    },
+    {
+      "code": "9000617",
+      "name": "임팩타민 파워 정 30T (조제용)",
+      "inventoryDays": 37,
+      "availableQty": 35664,
+      "avg3m": 30054,
+      "lastMonth": 32269,
+      "thisMonth": 17760
+    },
+    {
+      "code": "7300491",
+      "name": "이지덤뷰티 뷰티 57매 (파우치, 약국)",
+      "inventoryDays": 37,
+      "availableQty": 81665,
+      "avg3m": 68526,
+      "lastMonth": 70788,
+      "thisMonth": 36600
+    },
+    {
+      "code": "7000838",
+      "name": "스피틴정 20밀리그램(아토르바스타틴칼슘 삼수화물) 100TT",
+      "inventoryDays": 37,
+      "availableQty": 1213,
+      "avg3m": 1009,
+      "lastMonth": 1035,
+      "thisMonth": 648
+    },
+    {
+      "code": "7302171",
+      "name": "간편듀얼원샷_12병",
+      "inventoryDays": 39,
+      "availableQty": 4556,
+      "avg3m": 3582,
+      "lastMonth": 6877,
+      "thisMonth": 769
+    },
+    {
+      "code": "9306541",
+      "name": "코메키나캡슐 10C 완제품 (NEW)",
+      "inventoryDays": 39,
+      "availableQty": 180800,
+      "avg3m": 144875,
+      "lastMonth": 135564,
+      "thisMonth": 79681
+    },
+    {
+      "code": "9300771",
+      "name": "크레젯정10/10밀리그램(에제티미브,로수바스타틴) 100T(용기)",
+      "inventoryDays": 39,
+      "availableQty": 8426,
+      "avg3m": 6779,
+      "lastMonth": 6627,
+      "thisMonth": 4124
+    },
+    {
+      "code": "9300319",
+      "name": "뮤코트라정 100mg 30TT(용기)",
+      "inventoryDays": 39,
+      "availableQty": 5587,
+      "avg3m": 4426,
+      "lastMonth": 4951,
+      "thisMonth": 2108
+    },
+    {
+      "code": "7000300",
+      "name": "크레스토정 5mg / 30T",
+      "inventoryDays": 39,
+      "availableQty": 326087,
+      "avg3m": 258173,
+      "lastMonth": 264409,
+      "thisMonth": 124470
+    },
+    {
+      "code": "9000170",
+      "name": "베아자트엑스엘정(알푸조신염산염10mg)30T 용기",
+      "inventoryDays": 39,
+      "availableQty": 3406,
+      "avg3m": 2735,
+      "lastMonth": 2638,
+      "thisMonth": 910
+    },
+    {
+      "code": "7000294",
+      "name": "크레스토정 10mg / 30T",
+      "inventoryDays": 39,
+      "availableQty": 266312,
+      "avg3m": 213656,
+      "lastMonth": 202218,
+      "thisMonth": 129192
+    },
+    {
+      "code": "9000041",
+      "name": "티로파정 30TT",
+      "inventoryDays": 39,
+      "availableQty": 14682,
+      "avg3m": 11821,
+      "lastMonth": 11613,
+      "thisMonth": 7461
+    },
+    {
+      "code": "9000097",
+      "name": "다이아벡스 250밀리그램 30T(소포장)",
+      "inventoryDays": 39,
+      "availableQty": 29651,
+      "avg3m": 23381,
+      "lastMonth": 24415,
+      "thisMonth": 13780
+    },
+    {
+      "code": "9000287",
+      "name": "복합우루사 연질캡슐 80CP (NEW)",
+      "inventoryDays": 39,
+      "availableQty": 20718,
+      "avg3m": 16530,
+      "lastMonth": 17261,
+      "thisMonth": 8231
+    },
+    {
+      "code": "7000831",
+      "name": "세비카 HCT(10/40/12.5mg) 28T",
+      "inventoryDays": 40,
+      "availableQty": 6391,
+      "avg3m": 4937,
+      "lastMonth": 5455,
+      "thisMonth": 2516
+    },
+    {
+      "code": "7000808",
+      "name": "릭시아나정 60mg (Edoxaban Toxylate) 28T PPT",
+      "inventoryDays": 40,
+      "availableQty": 103156,
+      "avg3m": 80026,
+      "lastMonth": 84220,
+      "thisMonth": 40728
+    },
+    {
+      "code": "7302021",
+      "name": "다이소 닥터베어 비타민C (30정)_이앤에스",
+      "inventoryDays": 40,
+      "availableQty": 49620,
+      "avg3m": 38788,
+      "lastMonth": 34572,
+      "thisMonth": 18432
+    },
+    {
+      "code": "7300175",
+      "name": "스타빅현탁액 20mL 72PP(6포X12EA)",
+      "inventoryDays": 41,
+      "availableQty": 2524,
+      "avg3m": 1921,
+      "lastMonth": 2050,
+      "thisMonth": 1255
+    },
+    {
+      "code": "9000288",
+      "name": "대웅우루사 연질캡슐 120CP (NEW)",
+      "inventoryDays": 41,
+      "availableQty": 21732,
+      "avg3m": 16403,
+      "lastMonth": 17540,
+      "thisMonth": 8514
+    },
+    {
+      "code": "7000296",
+      "name": "크레스토정 20mg / 30T",
+      "inventoryDays": 41,
+      "availableQty": 61282,
+      "avg3m": 46699,
+      "lastMonth": 45727,
+      "thisMonth": 25755
+    },
+    {
+      "code": "9000858",
+      "name": "안플원서방정 300밀리그램 100T",
+      "inventoryDays": 41,
+      "availableQty": 9765,
+      "avg3m": 7367,
+      "lastMonth": 7245,
+      "thisMonth": 4366
+    },
+    {
+      "code": "9300768",
+      "name": "크레젯정10/20밀리그램(에제티미브,로수바스타틴) 30T(용기)",
+      "inventoryDays": 42,
+      "availableQty": 16449,
+      "avg3m": 12197,
+      "lastMonth": 12054,
+      "thisMonth": 5963
+    },
+    {
+      "code": "7000832",
+      "name": "세비카 HCT(5/40/12.5mg) 28T",
+      "inventoryDays": 42,
+      "availableQty": 8336,
+      "avg3m": 6115,
+      "lastMonth": 6884,
+      "thisMonth": 2907
+    },
+    {
+      "code": "7301652",
+      "name": "에너씨슬 플래티넘 K2",
+      "inventoryDays": 42,
+      "availableQty": 1618,
+      "avg3m": 1193,
+      "lastMonth": 819,
+      "thisMonth": 642
+    },
+    {
+      "code": "7301626",
+      "name": "베어헬스 마그네슘 30정",
+      "inventoryDays": 42,
+      "availableQty": 1185,
+      "avg3m": 866,
+      "lastMonth": 2055,
+      "thisMonth": 15
+    },
+    {
+      "code": "9301322",
+      "name": "액시드캡슐 150밀리그람(니자티딘)30C",
+      "inventoryDays": 42,
+      "availableQty": 10341,
+      "avg3m": 7715,
+      "lastMonth": 8546,
+      "thisMonth": 3484
+    },
+    {
+      "code": "7000830",
+      "name": "세비카 HCT(5/20/12.5mg) 28T",
+      "inventoryDays": 42,
+      "availableQty": 12330,
+      "avg3m": 9139,
+      "lastMonth": 10212,
+      "thisMonth": 4475
+    },
+    {
+      "code": "7302029",
+      "name": "다이소 닥터베어 코엔자임Q10 (30캡슐)_이앤에스",
+      "inventoryDays": 43,
+      "availableQty": 70884,
+      "avg3m": 50596,
+      "lastMonth": 53568,
+      "thisMonth": 17856
+    },
+    {
+      "code": "9000900",
+      "name": "타오르정5밀리그램(타다라필) 30T",
+      "inventoryDays": 43,
+      "availableQty": 8967,
+      "avg3m": 6522,
+      "lastMonth": 6796,
+      "thisMonth": 3834
+    },
+    {
+      "code": "9300072",
+      "name": "알리가연질캡슐10밀리그램 30C",
+      "inventoryDays": 43,
+      "availableQty": 934,
+      "avg3m": 669,
+      "lastMonth": 1111,
+      "thisMonth": 217
+    },
+    {
+      "code": "9000057",
+      "name": "다이아벡스 250밀리그램 100T",
+      "inventoryDays": 43,
+      "availableQty": 40309,
+      "avg3m": 29045,
+      "lastMonth": 27948,
+      "thisMonth": 14295
+    },
+    {
+      "code": "7300154",
+      "name": "콩코르정 5mg (Bisoprolol) 100T",
+      "inventoryDays": 43,
+      "availableQty": 43816,
+      "avg3m": 31897,
+      "lastMonth": 28985,
+      "thisMonth": 22997
+    },
+    {
+      "code": "9000061",
+      "name": "유글렉스정2밀리그램(글리메피리드) 100TT",
+      "inventoryDays": 43,
+      "availableQty": 2818,
+      "avg3m": 2008,
+      "lastMonth": 1829,
+      "thisMonth": 1100
+    },
+    {
+      "code": "9000073",
+      "name": "올메텍플러스정 20/12.5MG 300T",
+      "inventoryDays": 43,
+      "availableQty": 2261,
+      "avg3m": 1643,
+      "lastMonth": 1562,
+      "thisMonth": 106
+    },
+    {
+      "code": "9002012",
+      "name": "올로맥스20/5/10mg(올메사르탄메독소밀_암로디핀_로수바스타틴) 30T",
+      "inventoryDays": 44,
+      "availableQty": 9448,
+      "avg3m": 6721,
+      "lastMonth": 6687,
+      "thisMonth": 357
+    },
+    {
+      "code": "9301212",
+      "name": "뮤코트라서방정 150밀리그램 (레바미피드) 30TB",
+      "inventoryDays": 44,
+      "availableQty": 9264,
+      "avg3m": 6591,
+      "lastMonth": 6906,
+      "thisMonth": 2803
+    },
+    {
+      "code": "9000065",
+      "name": "올메텍정 20MG 30T",
+      "inventoryDays": 44,
+      "availableQty": 115007,
+      "avg3m": 81181,
+      "lastMonth": 82028,
+      "thisMonth": 5522
+    },
+    {
+      "code": "7301517",
+      "name": "에너씨슬 플래티넘 60캡(30일분)",
+      "inventoryDays": 45,
+      "availableQty": 28622,
+      "avg3m": 19678,
+      "lastMonth": 23119,
+      "thisMonth": 8736
+    },
+    {
+      "code": "7000844",
+      "name": "세비카정 10/40MG 28T",
+      "inventoryDays": 45,
+      "availableQty": 54005,
+      "avg3m": 37305,
+      "lastMonth": 37368,
+      "thisMonth": 19069
+    },
+    {
+      "code": "7301855",
+      "name": "이지엔6프로 연질캡슐 10CP(알피바이오)",
+      "inventoryDays": 46,
+      "availableQty": 213495,
+      "avg3m": 142446,
+      "lastMonth": 144811,
+      "thisMonth": 67182
+    },
+    {
+      "code": "7302062",
+      "name": "썬비타민연질캡슐 60C (PTP)",
+      "inventoryDays": 46,
+      "availableQty": 6477,
+      "avg3m": 4384,
+      "lastMonth": 2817,
+      "thisMonth": 1057
+    },
+    {
+      "code": "7301983",
+      "name": "이지엔6아랫배온열패치(하트형) 7P",
+      "inventoryDays": 46,
+      "availableQty": 651,
+      "avg3m": 439,
+      "lastMonth": 1159,
+      "thisMonth": 485
+    },
+    {
+      "code": "7301627",
+      "name": "베어헬스 비타민B 컴플렉스 30정",
+      "inventoryDays": 46,
+      "availableQty": 1230,
+      "avg3m": 823,
+      "lastMonth": 1875,
+      "thisMonth": 0
+    },
+    {
+      "code": "7301085",
+      "name": "이지덤뷰티 릴리프 57매 (파우치, 약국)",
+      "inventoryDays": 46,
+      "availableQty": 43544,
+      "avg3m": 29510,
+      "lastMonth": 28643,
+      "thisMonth": 15931
+    },
+    {
+      "code": "7300530",
+      "name": "이지덤 씬 2매 (파우치, 약국)_가위부착",
+      "inventoryDays": 46,
+      "availableQty": 76969,
+      "avg3m": 51401,
+      "lastMonth": 46596,
+      "thisMonth": 24841
+    },
+    {
+      "code": "7000792",
+      "name": "글루리아드정 500/2.5mg 120TT",
+      "inventoryDays": 46,
+      "availableQty": 543,
+      "avg3m": 369,
+      "lastMonth": 252,
+      "thisMonth": 222
+    },
+    {
+      "code": "9001446",
+      "name": "비리바정 300mg 30T",
+      "inventoryDays": 46,
+      "availableQty": 2273,
+      "avg3m": 1539,
+      "lastMonth": 1691,
+      "thisMonth": 988
+    },
+    {
+      "code": "9000027",
+      "name": "푸루나졸캡슐 50밀리그램(플루코나졸) 100CP",
+      "inventoryDays": 47,
+      "availableQty": 987,
+      "avg3m": 657,
+      "lastMonth": 568,
+      "thisMonth": 322
+    },
+    {
+      "code": "7302068",
+      "name": "에너씨슬 플래티넘 360캡슐",
+      "inventoryDays": 47,
+      "availableQty": 3383,
+      "avg3m": 2249,
+      "lastMonth": 2260,
+      "thisMonth": 987
+    },
+    {
+      "code": "7302038",
+      "name": "다이소 닥터베어 블랙마카 (60정)_이앤에스",
+      "inventoryDays": 47,
+      "availableQty": 19130,
+      "avg3m": 12753,
+      "lastMonth": 18250,
+      "thisMonth": 6720
+    },
+    {
+      "code": "9300186",
+      "name": "올메텍정10밀리그램(올메사르탄메독소밀) 150T 용기",
+      "inventoryDays": 47,
+      "availableQty": 14527,
+      "avg3m": 9559,
+      "lastMonth": 9591,
+      "thisMonth": 784
+    },
+    {
+      "code": "7302240",
+      "name": "다이소 닥터베어 rTG오메가3 (30캡슐)_한국코스모",
+      "inventoryDays": 48,
+      "availableQty": 84972,
+      "avg3m": 55300,
+      "lastMonth": 52128,
+      "thisMonth": 36864
+    },
+    {
+      "code": "7300492",
+      "name": "이지덤뷰티 뷰티 69매 (파우치, H&B)",
+      "inventoryDays": 48,
+      "availableQty": 44068,
+      "avg3m": 28480,
+      "lastMonth": 11200,
+      "thisMonth": 12480
+    },
+    {
+      "code": "9000072",
+      "name": "올메텍플러스정 20/12.5MG 30T",
+      "inventoryDays": 48,
+      "availableQty": 63659,
+      "avg3m": 41219,
+      "lastMonth": 42108,
+      "thisMonth": 2750
+    },
+    {
+      "code": "7000843",
+      "name": "세비카정 5/20MG 28T",
+      "inventoryDays": 49,
+      "availableQty": 300208,
+      "avg3m": 188724,
+      "lastMonth": 195865,
+      "thisMonth": 89228
+    },
+    {
+      "code": "7000305",
+      "name": "다이아벡스XR 서방정 1000MG 60T",
+      "inventoryDays": 49,
+      "availableQty": 168217,
+      "avg3m": 106750,
+      "lastMonth": 113051,
+      "thisMonth": 58234
+    },
+    {
+      "code": "7302242",
+      "name": "다이소 닥터베어 바나바잎 추출물 (30정)_코스맥스바이오",
+      "inventoryDays": 50,
+      "availableQty": 69295,
+      "avg3m": 42988,
+      "lastMonth": 45372,
+      "thisMonth": 8928
+    },
+    {
+      "code": "7000793",
+      "name": "글루리아드정 500/5mg 60TT(소포장)",
+      "inventoryDays": 50,
+      "availableQty": 1458,
+      "avg3m": 907,
+      "lastMonth": 948,
+      "thisMonth": 365
+    },
+    {
+      "code": "7302411",
+      "name": "[CH] 베어헬스 마그네슘 30정",
+      "inventoryDays": 50,
+      "availableQty": 99,
+      "avg3m": 62,
+      "lastMonth": 101,
+      "thisMonth": 15
+    },
+    {
+      "code": "7000845",
+      "name": "세비카정 5/40MG 28T",
+      "inventoryDays": 50,
+      "availableQty": 100588,
+      "avg3m": 62672,
+      "lastMonth": 59854,
+      "thisMonth": 33617
+    },
+    {
+      "code": "7000196",
+      "name": "아사콜좌약500밀리그람(메살라진) 20 Supp.",
+      "inventoryDays": 51,
+      "availableQty": 14264,
+      "avg3m": 8707,
+      "lastMonth": 9680,
+      "thisMonth": 7029
+    },
+    {
+      "code": "9000857",
+      "name": "안플원서방정300밀리그램 30T",
+      "inventoryDays": 51,
+      "availableQty": 23889,
+      "avg3m": 14630,
+      "lastMonth": 15178,
+      "thisMonth": 7210
+    },
+    {
+      "code": "9305367",
+      "name": "엔블로멧서방정0.3/1000mg(이나보글리플로진,메트포르민염산염)30T",
+      "inventoryDays": 53,
+      "availableQty": 21025,
+      "avg3m": 12244,
+      "lastMonth": 12206,
+      "thisMonth": 6425
+    },
+    {
+      "code": "9000060",
+      "name": "다이아벡스 250밀리그램 1000T",
+      "inventoryDays": 53,
+      "availableQty": 2932,
+      "avg3m": 1728,
+      "lastMonth": 1639,
+      "thisMonth": 924
+    },
+    {
+      "code": "9001057",
+      "name": "대웅로수바스타틴정 10밀리그램(로수바스타틴칼슘(미분화)) 100T",
+      "inventoryDays": 53,
+      "availableQty": 1520,
+      "avg3m": 893,
+      "lastMonth": 893,
+      "thisMonth": 316
+    },
+    {
+      "code": "9001056",
+      "name": "대웅로수바스타틴정5밀리그램(로수바스타틴칼슘(미분화)) 30T",
+      "inventoryDays": 54,
+      "availableQty": 9506,
+      "avg3m": 5476,
+      "lastMonth": 6112,
+      "thisMonth": 3049
+    },
+    {
+      "code": "9001031",
+      "name": "임팩타민프리미엄정 120정- 60TX2EA (NEW)",
+      "inventoryDays": 55,
+      "availableQty": 19377,
+      "avg3m": 10995,
+      "lastMonth": 10579,
+      "thisMonth": 4546
+    },
+    {
+      "code": "9301920",
+      "name": "리토바젯정 10/10mg 병_100T",
+      "inventoryDays": 55,
+      "availableQty": 12503,
+      "avg3m": 7087,
+      "lastMonth": 6968,
+      "thisMonth": 6330
+    },
+    {
+      "code": "9000290",
+      "name": "대웅프리미돈정 30T",
+      "inventoryDays": 56,
+      "availableQty": 11362,
+      "avg3m": 6239,
+      "lastMonth": 6810,
+      "thisMonth": 2798
+    },
+    {
+      "code": "9301909",
+      "name": "리토바젯정 10/10mg 병_30T",
+      "inventoryDays": 56,
+      "availableQty": 37604,
+      "avg3m": 20873,
+      "lastMonth": 17761,
+      "thisMonth": 19110
+    },
+    {
+      "code": "7302067",
+      "name": "이지듀 멜라샷 비타민CBA 30포",
+      "inventoryDays": 57,
+      "availableQty": 91,
+      "avg3m": 49,
+      "lastMonth": 54,
+      "thisMonth": 21
+    },
+    {
+      "code": "9000261",
+      "name": "에어탈정(아세클로페낙) 30TT",
+      "inventoryDays": 57,
+      "availableQty": 37295,
+      "avg3m": 20149,
+      "lastMonth": 18398,
+      "thisMonth": 8773
+    },
+    {
+      "code": "7300174",
+      "name": "스타빅현탁액 20mL 100PP(20포X5EA)",
+      "inventoryDays": 58,
+      "availableQty": 31723,
+      "avg3m": 16937,
+      "lastMonth": 17904,
+      "thisMonth": 13719
+    },
+    {
+      "code": "7301801",
+      "name": "타오르구강붕해필름20밀리그램(타다라필) 10매",
+      "inventoryDays": 59,
+      "availableQty": 1502,
+      "avg3m": 788,
+      "lastMonth": 953,
+      "thisMonth": 382
+    },
+    {
+      "code": "9306835",
+      "name": "이지에프새살연고 5g (1EA*10 bundle) 약국용",
+      "inventoryDays": 59,
+      "availableQty": 2972,
+      "avg3m": 1570,
+      "lastMonth": 1864,
+      "thisMonth": 664
+    },
+    {
+      "code": "7000837",
+      "name": "스피틴정 20밀리그램(아토르바스타틴칼슘 삼수화물) 30TT",
+      "inventoryDays": 59,
+      "availableQty": 4008,
+      "avg3m": 2100,
+      "lastMonth": 1981,
+      "thisMonth": 1121
+    },
+    {
+      "code": "9000283",
+      "name": "복합우루사 연질캡슐 120CP (NEW)",
+      "inventoryDays": 59,
+      "availableQty": 9454,
+      "avg3m": 4982,
+      "lastMonth": 4989,
+      "thisMonth": 1768
+    },
+    {
+      "code": "9001059",
+      "name": "대웅로수바스타틴정 5밀리그램(로수바스타틴칼슘(미분화)) 100T",
+      "inventoryDays": 59,
+      "availableQty": 1878,
+      "avg3m": 983,
+      "lastMonth": 1012,
+      "thisMonth": 470
+    }
+  ]
+}

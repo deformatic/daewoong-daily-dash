@@ -1,0 +1,58 @@
+{
+  "referenceDate": "2026-01-16",
+  "monthElapsedRate": 0.5161,
+  "dayOfMonth": 16,
+  "totalDays": 31,
+  "items": [
+    {
+      "code": "7301979",
+      "name": "이지엔6프로 연질캡슐 30CP(알피바이오)",
+      "sf": 50000,
+      "actual": 28136,
+      "salesRate": 0.5627,
+      "monthElapsed": 0.5161,
+      "gap": 0.0466,
+      "status": "ahead"
+    },
+    {
+      "code": "9312124",
+      "name": "씨콜드프리미엄정 10T(PTP)",
+      "sf": 53000,
+      "actual": 23762,
+      "salesRate": 0.4483,
+      "monthElapsed": 0.5161,
+      "gap": -0.0678,
+      "status": "behind"
+    },
+    {
+      "code": "9300077",
+      "name": "닥터베아제정 10T",
+      "sf": 100000,
+      "actual": 45459,
+      "salesRate": 0.4546,
+      "monthElapsed": 0.5161,
+      "gap": -0.0615,
+      "status": "behind"
+    },
+    {
+      "code": "7000304",
+      "name": "다이아벡스XR 서방정 500mg 60T",
+      "sf": 137335,
+      "actual": 70305,
+      "salesRate": 0.5119,
+      "monthElapsed": 0.5161,
+      "gap": -0.0042,
+      "status": "behind"
+    },
+    {
+      "code": "9300682",
+      "name": "우루사정 100밀리그램 30T-병",
+      "sf": 56644,
+      "actual": 47838,
+      "salesRate": 0.8445,
+      "monthElapsed": 0.5161,
+      "gap": 0.3284,
+      "status": "ahead"
+    }
+  ]
+}
